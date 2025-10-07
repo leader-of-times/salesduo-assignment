@@ -1,0 +1,37 @@
+Sprint Planning Meeting – October 7, 2025
+
+Attendees: Alex (Scrum Master), Jordan (Backend Dev), Casey (Frontend Dev), Taylor (Designer), Morgan (DevOps)
+
+Sprint Goal: Complete user authentication system and deploy to staging
+
+Key Decisions Made:
+1. We will use OAuth 2.0 with JWT tokens for authentication
+2. Deployment to staging environment scheduled for October 20
+3. Database migration will happen during the Oct 15-16 weekend
+4. Team agreed to switch daily standups from 9 AM to 10 AM starting next week
+
+Discussion Summary:
+Alex opened the meeting by reviewing last sprint's velocity. The team completed 34 story points, exceeding our 28-point target.
+
+Jordan proposed implementing Redis for session management. After discussion, we decided this is essential for horizontal scaling and approved it for this sprint.
+
+Casey requested additional design assets for the login flow. Taylor committed to delivering high-fidelity mockups by October 10.
+
+Morgan highlighted that the staging environment needs SSL certificates updated before deployment. This is now a blocker that must be resolved by October 18.
+
+Taylor suggested adding two-factor authentication in this sprint, but the team decided to defer it to Sprint 15 to maintain focus.
+
+Action Items:
+- Implement OAuth 2.0 backend endpoints (Jordan, due Oct 12)
+- Design login/signup UI mockups (Taylor, due Oct 10)
+- Set up Redis cluster for sessions (Morgan, due Oct 14)
+- Write integration tests for auth flow (Jordan, due Oct 17)
+- Update SSL certificates on staging (Morgan, due Oct 18)
+- Create user documentation for auth features (Casey, due Oct 19)
+- Code review and merge to staging branch (Alex, due Oct 19)
+
+Blockers:
+- SSL certificate renewal (assigned to Morgan)
+- Design mockups pending (assigned to Taylor)
+
+Next sprint planning: October 21, 2025

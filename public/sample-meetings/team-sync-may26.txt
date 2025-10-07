@@ -1,0 +1,24 @@
+Team Sync – May 26, 2025
+
+Attendees: Ravi (Engineering Lead), Priya (Operations), Sarah (Product Manager), Mike (QA)
+
+Discussion Points:
+
+- We'll launch the new product on June 10.
+- Ravi to prepare onboarding docs by June 5.
+- Priya will follow up with logistics team on packaging delay.
+- Beta users requested a mobile-first dashboard.
+
+Sarah mentioned that we need to prioritize the mobile experience based on user feedback from the last sprint. The analytics show 68% of beta users access the platform via mobile devices.
+
+Mike raised concerns about the current test coverage. We decided to maintain at least 80% code coverage before launch.
+
+Priya confirmed the packaging materials will arrive by June 3, giving us a week buffer before launch.
+
+Action Items Summary:
+- Onboarding documentation (Ravi, due June 5)
+- Logistics follow-up on packaging (Priya, ASAP)
+- Mobile dashboard design review (Sarah, due June 1)
+- Increase test coverage to 80% (Mike, due June 8)
+
+Next meeting scheduled for June 2 to review launch readiness.
