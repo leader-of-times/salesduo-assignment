@@ -5,7 +5,7 @@ An intelligent Node.js backend service that automatically extracts structured in
 ## 📋 Features
 
 - ✅ **Multiple Input Formats**: Accepts raw text, JSON, or `.txt` file uploads
-- 🧠 **AI-Powered Extraction**: Uses Google Gemini 1.5 Flash for intelligent parsing
+- 🧠 **AI-Powered Extraction**: Uses Google Gemini 2.0 Flash for intelligent parsing
 - 📊 **Structured Output**: Returns summary, decisions, and action items in JSON
 - ⚡ **Built with Next.js 14**: Modern API routes with excellent performance
 - 🛡️ **Robust Error Handling**: Handles timeouts, rate limits, and invalid inputs
